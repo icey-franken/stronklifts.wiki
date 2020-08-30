@@ -1,5 +1,7 @@
 Welcome to the stronklifts wiki!
 
+Visit the [live site](https://stronklifts.herokuapp.com/) hosted on Heroku
+
 Stronklifts is a desktop clone of the Stronglifts 5x5 mobile app, which allows users to track their workout progress and add custom exercises.
 
 # Stronklifts Wiki
