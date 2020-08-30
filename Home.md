@@ -8,3 +8,4 @@ Stronklifts is a desktop clone of the Stronglifts 5x5 mobile app, which allows u
 * [Sample State](https://github.com/icey-franken/stronklifts/wiki/sample-state)
 * [Backend Routes](https://github.com/icey-franken/stronklifts/wiki/backend-routes)
 * [Frontend Routes](https://github.com/icey-franken/stronklifts/wiki/frontend-routes)
+* [Wireframes](https://github.com/icey-franken/stronklifts/wiki/wireframes)
