@@ -1,3 +1,5 @@
+consider adding data model pictures from https://drawsql.app/app-academy-5/diagrams/stronklifts
+
 # Users
 
 | Column name | Data Type | Details |
