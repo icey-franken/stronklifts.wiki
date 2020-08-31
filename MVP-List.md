@@ -7,4 +7,4 @@ Stronklifts description
 ### User Auth - sign up, login, logout, and demo user ([start date], [time estimate])
 * description
 
-### Continue with feature list....
+### Continue with feature list.... FILL ME OUT PLZ
