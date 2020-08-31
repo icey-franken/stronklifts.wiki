@@ -1,3 +1,3 @@
 # Wireframes
 
-* I think Ed said not to worry too much about this for now
+* working these out on whiteboard - will upload photos
