@@ -19,11 +19,13 @@ Stronklifts description
 * should load current workout view based on one of two default days (A/B)
   * A/B workout displayed based on previous workout
 * should load working weights based on if last exercise successful or not
-  * if successful is false and number of fails is 3, working weight should automatically be decremented
+  * if successful attribute on most recent exercise is true, increment working weight by 5 lbs
+  * if successful is false on exercise entry and number of fails < 3, keep same working weight
+  * if successful is false on exercise entry and number of fails >= 3, working weight should automatically be decremented by 20%
 
 ### View current workout (read)
 * display exercises for the workout (default program is 3)
-* display clickable circles representing each set (default is 5)
+* display empty clickable circles on load representing each set (default is 5)
 * display working weight for each exercise
 
 ### Update current workout (update)
@@ -40,8 +42,10 @@ Stronklifts description
 
 ## Custom exercises/workouts
 
-### Allow user to customize set/rep ranges of a program
+### Allow user to customize set/rep ranges of an existing exercise
 
 ### Allow user to create a custom exercise and add set/rep ranges
 
 ### Allow user to add a custom exercise to an existing program
+
+### Allow user to add default/custom exercises to a new program
