@@ -15,4 +15,5 @@ Routes rendered in Pages component:
 * /login - Log in page
 * /signup - Sign up page
 * /workouts/:id - Live workout page
+  * consider aliasing workout id to a date - more meaningful to user
 * /calendar - History
