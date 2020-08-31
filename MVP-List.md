@@ -18,6 +18,8 @@ Stronklifts description
 * should be accessible from a link on homepage
 * should load current workout view based on one of two default days (A/B)
   * A/B workout displayed based on previous workout
+* should load working weights based on if last exercise successful or not
+  * if successful is false and number of fails is 3, working weight should automatically be decremented
 
 ### View current workout (read)
 * display exercises for the workout (default program is 3)
