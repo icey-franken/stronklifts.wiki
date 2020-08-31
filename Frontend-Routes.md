@@ -17,3 +17,4 @@ Routes rendered in Pages component:
 * /workouts/:id - Live workout page
   * consider aliasing workout id to a date - more meaningful to user
 * /calendar - History
+  * maybe /calendar/:monthName-year? E.g. /calendar/aug-2020
