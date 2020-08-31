@@ -1,7 +1,7 @@
 See data model [here](https://drawsql.app/app-academy-5/diagrams/stronklifts)
 
 **only data models for workouts are included here**
-* add changes - separate tables for exercise names and working weights!
+# need to add changes - separate tables for exercise names and working weights!
 
 # Users
 
