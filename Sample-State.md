@@ -37,12 +37,23 @@ pastWorkouts: {
     id: 2,
     workoutDate: 20200827,
     exerciseIds: [4, 5, 6],
+    workoutNotesId: null,
   },
   3: {
     id: 3,
     workoutDate: 20200829,
     exerciseIds: [7, 8, 9],
+    workoutNotesId: null,
   },
+}
+```
+
+* workout notes
+```
+workoutNotes: {
+  1: {
+    id: 1,
+    description: "Pain in right elbow during squats - adjusted bar position higher on traps and felt better.",
 }
 ```
 
@@ -137,4 +148,13 @@ sets: {
     setOrder: 5,
     numRepsActual: 3,
   }, 
+
+...
+
+  52: {
+    id: 52,
+    setOrder: 5,
+    numRepsActual: null,
+  },
+}
 ```
