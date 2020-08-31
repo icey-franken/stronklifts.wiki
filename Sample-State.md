@@ -1,1 +1,1 @@
-provide examples for each slice of state
+provide examples for each slice of state - right now I have no idea what this will look like. Need to think.
