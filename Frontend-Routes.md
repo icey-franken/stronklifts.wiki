@@ -1,5 +1,18 @@
 # Frontend Routes
 
-Component tree organization:
+# ??? confused about this page's organization
 
-Routes rendered:
+Component tree organization:
+* Root 
+  * Provider 
+    * App 
+      * NavBar
+      * Pages (see below)
+      * Footer 
+
+Routes rendered in Pages component:
+* / - Homepage
+* /login - Log in page
+* /signup - Sign up page
+* /workouts/:id - Live workout page
+* /calendar - History
