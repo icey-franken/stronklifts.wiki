@@ -2,9 +2,9 @@
 
 Stronklifts description
 
-## [DONE] Hosting on Heroku (start/end 8/30/2020 - ~1 h)
+## 1. [DONE] Hosting on Heroku (start/end 8/30/2020 - ~1 h)
 
-## [DONE] User Auth (start 8/31/2020 - ~10 h)
+## 2. [DONE] User Auth (start 8/31/2020 - ~10 h)
 ### login (est. 5 h)
 * ~2 h for basic setup
 * ~3 h for styling
@@ -12,7 +12,9 @@ Stronklifts description
 ### logout (est. 2 h)
 ### demo user (done)
 
-## Workout page
+## 3. Production README
+
+## 4. Workout page
 
 ### [DONE] Start a new workout (create)
 * should be accessible from a link on homepage
@@ -37,14 +39,14 @@ Stronklifts description
 
 ### [DONE] Delete current workout (delete) 
 
-## History page
+## 5. History page
 
 ### View workout history
 * simple display with each workout summarized on ~1 line
 * each workout line has buttons to edit or delete
 * clicking edit button should bring up the workout page view for the selected workout
 
-## Calendar page
+## 6. Calendar page
 
 ### View by month
 * highlight workout days with red circles
@@ -53,7 +55,7 @@ Stronklifts description
   * clicking on a non-workout day should do nothing
 * arrow buttons to change month
 
-## Graph page
+## 7. Graph page
 
 * show a plot of working weight vs time for each lift
 * allow user to select individual exercises or all
@@ -61,12 +63,12 @@ Stronklifts description
 * allow user to select different time periods (1 month, 3 month, 1 year, all time) 
 * consider implementing a bodyweight tracker as well - would need to add a bodyweight field on the workout page as well
 
-## Demos page
+## 8. Demos page
 
 * links to reputable form demo videos and text descriptions of exercises
 * could also include a list of cues for each exercise along with explanations
 
-## Custom exercises/workouts
+## 9. Custom exercises/workouts
 
 ### Allow user to customize set/rep ranges of an existing exercise
 
