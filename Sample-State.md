@@ -1,4 +1,4 @@
-provide examples for each slice of state - right now I have no idea what this will look like. Need to think.
+* example proposal checklist has "entities", "session", "errors", and "ui" - not sure what to do with that. 
 
 * do not need to store all users in redux store state - only current user
 ```
@@ -7,7 +7,7 @@ user: {
     id: 1,
     username: 'Demo User'
     currentWorkoutId: 4, //I can store this here, or I can have a separate slice of state called currentWorkout - not sure which is better, OR I can include this in usersWorkoutIds - I'll figure it out the hard way
-    workoutIds: [1, 2, 3],
+    workoutIds: [1, 2, 3, 4],
   },
 },
 ```
@@ -48,7 +48,7 @@ pastWorkouts: {
 }
 ```
 
-* workout notes
+* workout notes - update store so that notes are contained on a workout - no need to have them separate in redux store
 ```
 workoutNotes: {
   1: {
