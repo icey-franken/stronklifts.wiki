@@ -41,7 +41,7 @@ Stronklifts description
 
 ## 5. History page
 
-### View workout history
+### View workout history - basic functionality complete - add styling
 * simple display with each workout summarized on ~1 line
 * each workout line has buttons to edit or delete
 * clicking edit button should bring up the workout page view for the selected workout
