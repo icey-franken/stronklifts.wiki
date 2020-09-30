@@ -57,9 +57,11 @@ Stronklifts description
 
 ## 7. Graph page
 
+* base design on robinhood.com plots
 * show a plot of working weight vs time for each lift
 * allow user to select individual exercises or all
   * could also display a graph for each exercise on one page view
+  * better yet - have sticky buttons for each exercise (and all) that user can click to choose to view whatever comparison they would like.
 * allow user to select different time periods (1 month, 3 month, 1 year, all time) 
 * consider implementing a bodyweight tracker as well - would need to add a bodyweight field on the workout page as well
 
