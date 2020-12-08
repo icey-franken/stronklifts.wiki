@@ -32,8 +32,6 @@
 ### Delete current workout
 
 ## 5. History page
-
-### View workout history
 * simple display with each workout summarized on ~1 line
 * each workout line has buttons to edit or delete
 * clicking edit button should bring up the workout page view for the selected workout
