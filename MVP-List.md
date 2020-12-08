@@ -1,22 +1,14 @@
 # MVP List
 
-Stronklifts description
-
-## 1. [DONE] Hosting on Heroku (start/end 8/30/2020 - ~1 h)
-
-## 2. [DONE] User Auth (start 8/31/2020 - ~10 h)
-### login (est. 5 h)
-* ~2 h for basic setup
-* ~3 h for styling
-### sign up (est. 3 h)
-### logout (est. 2 h)
-### demo user (done)
-
+## 1. Hosting on Heroku
+## 2. User Auth
+### login
+### sign up
+### logout
+### demo user
 ## 3. Production README
-
 ## 4. Workout page
-
-### [DONE] Start a new workout (create)
+### Start a new workout 
 * should be accessible from a link on homepage
 * should load current workout view based on one of two default days (A/B)
   * A/B workout displayed based on previous workout
@@ -25,23 +17,23 @@ Stronklifts description
   * if successful is false on exercise entry and number of fails < 3, keep same working weight
   * if successful is false on exercise entry and number of fails >= 3, working weight should automatically be decremented by 20%
 
-### View current workout (read)
+### View current workout
 * display exercises for the workout (default program is 3)
 * display empty clickable circles on load representing each set (default is 5)
 * display working weight for each exercise
 * [TODO] display note field and allow user input
 * [TODO] display workout date with a clickable dropdown that brings up a calendar
 
-### Update current workout (update)
+### Update current workout 
 * update each set circle on a click to change number of reps completed (default goal reps is 5)
 * [TODO] update working weight by clicking on current working weight
 * save updated workout by clicking workout complete button
 
-### [DONE] Delete current workout (delete) 
+### Delete current workout
 
 ## 5. History page
 
-### View workout history - basic functionality complete - add styling
+### View workout history
 * simple display with each workout summarized on ~1 line
 * each workout line has buttons to edit or delete
 * clicking edit button should bring up the workout page view for the selected workout
