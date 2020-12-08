@@ -50,8 +50,6 @@
 
 # Future Features
 ## 1. Calendar page
-
-### View by month
 * highlight workout days with red circles
 * link each workout day (red circle) to a workout view
   * clicking on a workout day should bring user to the edit page for that workout
@@ -59,16 +57,11 @@
 * arrow buttons to change month
 
 ## 2. Demos page
-
 * links to reputable form demo videos and text descriptions of exercises
 * could also include a list of cues for each exercise along with explanations
 
 ## 3. Custom exercises/workouts
-
-### Allow user to customize set/rep ranges of an existing exercise
-
-### Allow user to create a custom exercise and add set/rep ranges
-
-### Allow user to add a custom exercise to an existing program
-
-### Allow user to add default/custom exercises to a new program
+* Allow user to customize set/rep ranges of an existing exercise
+* Allow user to create a custom exercise and add set/rep ranges
+* Allow user to add a custom exercise to an existing program
+* Allow user to add default/custom exercises to a new program
