@@ -38,16 +38,7 @@
 * each workout line has buttons to edit or delete
 * clicking edit button should bring up the workout page view for the selected workout
 
-## 6. Calendar page
-
-### View by month
-* highlight workout days with red circles
-* link each workout day (red circle) to a workout view
-  * clicking on a workout day should bring user to the edit page for that workout
-  * clicking on a non-workout day should do nothing
-* arrow buttons to change month
-
-## 7. Graph page
+## 6. Graph page
 
 * base design on robinhood.com plots
 * show a plot of working weight vs time for each lift
@@ -57,12 +48,22 @@
 * allow user to select different time periods (1 month, 3 month, 1 year, all time) 
 * consider implementing a bodyweight tracker as well - would need to add a bodyweight field on the workout page as well
 
-## 8. Demos page
+# Future Features
+## 1. Calendar page
+
+### View by month
+* highlight workout days with red circles
+* link each workout day (red circle) to a workout view
+  * clicking on a workout day should bring user to the edit page for that workout
+  * clicking on a non-workout day should do nothing
+* arrow buttons to change month
+
+## 2. Demos page
 
 * links to reputable form demo videos and text descriptions of exercises
 * could also include a list of cues for each exercise along with explanations
 
-## 9. Custom exercises/workouts
+## 3. Custom exercises/workouts
 
 ### Allow user to customize set/rep ranges of an existing exercise
 
